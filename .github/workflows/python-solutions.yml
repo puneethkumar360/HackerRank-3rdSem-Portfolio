@@ -1,0 +1,13 @@
+name: Verify all five algorithm solutions
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solutions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Samples, boundary cases, random references and scale
+        run: python3 tests/test_solutions.py
