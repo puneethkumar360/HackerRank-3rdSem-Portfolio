@@ -22,4 +22,4 @@ O(1) time and space because input and output lengths are fixed.
 
 07:05:45PM becomes 19:05:45. Midnight becomes 00:00:00; noon stays 12:00:00.
 
-Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; platform acceptance is pending.
+Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; all five mandatory platform submissions are accepted.

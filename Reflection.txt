@@ -1,0 +1,12 @@
+Reflection - 200 words
+Prepared with coding and writing assistance; review in your own voice.
+
+This portfolio brings together five algorithm solutions, accepted HackerRank submissions, complexity notes, and automated tests. The central lesson is that problem solving depends on selecting the right operations and accounting for their costs.
+
+Diagonal Difference reads two diagonal entries per row instead of revisiting every matrix cell. Compare the Triplets compares exactly three pairs, so its work is constant under the stated constraints. Time Conversion requires treatment of midnight and noon; reducing the hour modulo twelve makes both cases easier to explain.
+
+Dynamic Array adds a different challenge because each query depends on the previous answer. XOR selects the target sequence, while appending and indexed access implement the required operations. Its memory analysis must include appended values and returned answers, rather than counting only the sequence containers.
+
+Sparse Arrays uses a frequency dictionary to replace repeated scans with count lookups. Expected lookup efficiency improves query processing, although variable string lengths and hashing assumptions still matter.
+
+The verification suite checks samples, boundary cases, randomized comparisons, and larger inputs. All five mandatory submissions are accepted, and practice produced a three-star C++ badge. My next step is to explain these solutions independently and extend the tests when experimenting with alternative approaches and constraints.

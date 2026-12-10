@@ -22,4 +22,4 @@ O(N+Q) amortized time; O(N+A+R) space, where A counts appends and R returned ans
 
 The standard five-query example with N=2 returns 7 and 3.
 
-Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; platform acceptance is pending.
+Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; all five mandatory platform submissions are accepted.

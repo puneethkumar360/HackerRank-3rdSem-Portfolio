@@ -56,3 +56,9 @@ The screenshots above were captured directly from the HackerRank website. The ba
 The C++ badge practice covers variable-length arrays, reversing an array, functions, pointer updates, and typed input/output. Each source has its own main function and can be compiled with `g++ -std=c++11 source.cpp -o solution`.
 
 Prepared with coding assistance. Review the algorithms and their trade-offs so you can explain the submission.
+
+## Submission report
+
+[Two-page submission report](Activity_8_Report.pdf) includes live repository/profile links, all five accepted submission links, complexity analysis, a 200-word reflection and real platform screenshots. The reflection is also available as [plain text](Reflection.txt).
+
+[Successful GitHub Actions verification](https://github.com/puneethkumar360/HackerRank-3rdSem-Portfolio/actions/runs/48519158678).

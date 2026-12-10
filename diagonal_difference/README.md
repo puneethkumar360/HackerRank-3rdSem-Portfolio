@@ -22,4 +22,4 @@ O(N) time, O(1) auxiliary space. Reading the full matrix in the standalone wrapp
 
 The 3 by 3 sample returns 15; any 1 by 1 matrix returns 0.
 
-Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; platform acceptance is pending.
+Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; all five mandatory platform submissions are accepted.

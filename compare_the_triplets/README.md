@@ -22,4 +22,4 @@ O(1) time and space for three ratings. Generalising to K ratings gives O(K) time
 
 Ratings [5,6,7] and [3,6,10] return [1,1]; equal triplets return [0,0].
 
-Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; platform acceptance is pending.
+Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; all five mandatory platform submissions are accepted.

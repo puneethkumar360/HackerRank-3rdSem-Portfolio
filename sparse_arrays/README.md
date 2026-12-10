@@ -22,4 +22,4 @@ Expected O(N+Q) time for bounded-length strings. O(U) dictionary entries, or O(U
 
 For strings aba, baba, aba, xzxb and queries aba, xzxb, ab, return [2,1,0].
 
-Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; platform acceptance is pending.
+Run `python3 solution.py` with challenge-format standard input. Local correctness tests are in `../tests/test_solutions.py`; all five mandatory platform submissions are accepted.
